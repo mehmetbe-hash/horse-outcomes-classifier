@@ -9,6 +9,10 @@ End-to-end tabular classification pipeline for predicting horse health outcomes 
 - Best 5-Fold CV Micro-F1: **0.7182**; OOF Micro-F1 with `euthanized` probability multiplier (`0.9`): **0.7198**.
 - Verified `submission.csv`: **824 rows**, `id` range `1235–2058`, **0 missing values**.
 
+## Live Demo & Artifacts
+- **Streamlit App:** https://horse-outcomes-s3e22.streamlit.app/
+- **Model Release (`v1.0.0`):** https://github.com/mehmetbe-hash/horse-outcomes-classifier/releases/tag/v1.0.0 (`horse_voting_model.zip`)
+
 ## Saved Artifacts
 - `horse_voting_model.joblib`
 - `horse_label_encoder.joblib`
